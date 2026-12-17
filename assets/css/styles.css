@@ -390,39 +390,6 @@ nav.scrolled {
 /* GitHub link needs max-content width to not stretch full row */
 .credibility__github { width: auto; align-self: center; }
 
-/* === FOUNDERS === */
-.founders { padding: 140px 0; background: var(--surface); }
-.founders__inner {
-  max-width: 1200px; margin: 0 auto; padding: 0 48px;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
-}
-.founders__text h2 {
-  font-family: 'Outfit'; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 800;
-  letter-spacing: -1px; margin-bottom: 24px; line-height: 1.1;
-}
-.founders__text h2 em { font-weight: 300; font-style: normal; }
-.founders__text p { color: var(--graphite); line-height: 1.8; margin-bottom: 16px; }
-.founders__flags { display: flex; gap: 16px; margin-top: 28px; }
-.flag {
-  display: flex; align-items: center; gap: 8px;
-  font-family: 'JetBrains Mono'; font-size: 0.75rem; color: var(--graphite);
-  letter-spacing: 1px;
-}
-.flag span { font-size: 1.2rem; }
-.founders__tagline {
-  font-family: 'JetBrains Mono'; font-size: 0.8rem; color: var(--lime);
-  letter-spacing: 2px; text-transform: uppercase; margin-top: 32px; opacity: 0.7;
-}
-.founders__visual { display: flex; gap: 20px; justify-content: center; align-items: flex-start; }
-.founder-card {
-  border-radius: 20px; overflow: hidden; width: 220px;
-  box-shadow: 0 20px 60px var(--shadow-card); transition: transform 0.4s;
-  display: flex; font-size: 0; line-height: 0; padding: 0;
-}
-.founder-card:nth-child(2) { margin-top: 40px; }
-.founder-card:hover { transform: translateY(-8px); }
-.founder-card img { width: 100%; height: auto; display: block; }
-
 /* === CTA === */
 .cta { padding: 160px 0; text-align: center; position: relative; }
 .cta::before {
@@ -642,8 +609,6 @@ a:focus-visible, button:focus-visible {
   .services__cards { grid-template-columns: 1fr; }
   .process__steps { grid-template-columns: repeat(2, 1fr); }
   .credibility__strengths { grid-template-columns: 1fr; padding: 28px 24px; }
-  .founders__inner { grid-template-columns: 1fr; gap: 48px; }
-  .founders__visual { order: -1; }
   .footer__inner { flex-direction: column; gap: 20px; text-align: center; }
 }
 
@@ -664,6 +629,4 @@ a:focus-visible, button:focus-visible {
   .credibility__inner { padding: 0 24px; }
   .credibility__stats { gap: 12px; margin-bottom: 56px; }
   .stat { padding: 28px 22px; }
-  .founders__inner { padding: 0 24px; }
-  .founder-card { width: 160px; }
 }

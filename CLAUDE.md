@@ -56,5 +56,4 @@ Sitio web de portafolio para **Confluex**, agencia de desarrollo web, automatiza
 - SEO: meta descriptions, Open Graph, datos estructurados
 
 ## Authors
-- **Nicolas Boggioni Troncoso** — Co-Founder & Developer
-- **Geison Herrera** — Co-Founder & Designer
+- **Nicolas Boggioni Troncoso** — Fundador
