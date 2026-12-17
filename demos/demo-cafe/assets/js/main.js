@@ -50,16 +50,16 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 (function() {
     const data = {
         welcome: {
-            msg: 'Hola! Bienvenido a Origen & Altitud Cafe. En que te puedo ayudar?',
+            msg: 'Hola! Bienvenido a Origen & Altitud Café. En que te puedo ayudar?',
             options: [
-                { label: 'Ver menu', next: 'menu' },
+                { label: 'Ver menú', next: 'menu' },
                 { label: 'Horarios', next: 'horarios' },
-                { label: 'Ubicacion', next: 'ubicacion' },
+                { label: 'Ubicación', next: 'ubicacion' },
                 { label: 'Reservar mesa', next: 'reservar' }
             ]
         },
         menu: {
-            msg: 'Nuestros clasicos:\n\n- Espresso Doble - $4.500\n- Latte Macchiato - $6.800\n- Filtrado V60 - $8.000\n- Cold Brew - $9.500\n\nTe interesa algo mas?',
+            msg: 'Nuestros clásicos:\n\n- Espresso Doble - $4.500\n- Latte Macchiato - $6.800\n- Filtrado V60 - $8.000\n- Cold Brew - $9.500\n\nTe interesa algo más?',
             options: [
                 { label: 'Horarios', next: 'horarios' },
                 { label: 'Reservar mesa', next: 'reservar' },
@@ -69,14 +69,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         horarios: {
             msg: 'Nuestro horario:\n\nLunes a Domingo\n7:00 AM - 8:00 PM\n\nTe esperamos!',
             options: [
-                { label: 'Ver menu', next: 'menu' },
-                { label: 'Ubicacion', next: 'ubicacion' },
+                { label: 'Ver menú', next: 'menu' },
+                { label: 'Ubicación', next: 'ubicacion' },
                 { label: 'Reservar mesa', next: 'reservar' },
                 { label: 'Volver al inicio', next: 'welcome' }
             ]
         },
         ubicacion: {
-            msg: 'Estamos en:\n\nManizales, Caldas\nEn el corazon del Eje Cafetero\n\n+57 300 000 0000',
+            msg: 'Estamos en:\n\nManizales, Caldas\nEn el corazón del Eje Cafetero\n\n+57 300 000 0000',
             options: [
                 { label: 'Ver en Google Maps', next: 'maps' },
                 { label: 'Horarios', next: 'horarios' },
@@ -87,7 +87,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             msg: 'Te abrimos Google Maps para que nos encuentres facilmente!',
             action: () => window.open('https://maps.google.com?q=Manizales+Caldas', '_blank'),
             options: [
-                { label: 'Ver menu', next: 'menu' },
+                { label: 'Ver menú', next: 'menu' },
                 { label: 'Reservar mesa', next: 'reservar' },
                 { label: 'Volver al inicio', next: 'welcome' }
             ]
@@ -96,7 +96,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             msg: 'Para reservar tu mesa:\n\nLlamanos o escribenos por WhatsApp al:\n+57 300 000 0000\n\nIndicanos fecha, hora y cantidad de personas. Con gusto te atendemos!',
             options: [
                 { label: 'WhatsApp', next: 'whatsapp' },
-                { label: 'Ver menu', next: 'menu' },
+                { label: 'Ver menú', next: 'menu' },
                 { label: 'Volver al inicio', next: 'welcome' }
             ]
         },
@@ -104,7 +104,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             msg: 'Te redirigimos a WhatsApp!',
             action: () => window.open('https://wa.me/573000000000?text=Hola!%20Quiero%20reservar%20una%20mesa', '_blank'),
             options: [
-                { label: 'Ver menu', next: 'menu' },
+                { label: 'Ver menú', next: 'menu' },
                 { label: 'Volver al inicio', next: 'welcome' }
             ]
         }

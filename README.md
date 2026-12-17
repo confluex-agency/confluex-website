@@ -94,7 +94,6 @@ npx serve .
 
 ## Autores
 
-- **Nicolas Boggioni Troncoso** — Co-Founder & Developer
-- **Geison Herrera** — Co-Founder & Designer
+- **Nicolas Boggioni Troncoso** — Fundador
 
 Agencia: [Confluex](https://confluex.dev)

@@ -32,14 +32,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 (function() {
     var faq = {
         welcome: { msg: 'Hola! Soy el asistente de Sabor de mi Tierra. Como te puedo ayudar?', options: [
-            { label: 'Ver menu', next: 'menu' }, { label: 'Reservar mesa', next: 'reserva_start' },
+            { label: 'Ver menú', next: 'menu' }, { label: 'Reservar mesa', next: 'reserva_start' },
             { label: 'Horarios', next: 'horarios' }, { label: 'Domicilios', next: 'domicilios' }
         ]},
-        menu: { msg: 'Nuestros platos estrella:\n\n- Bandeja Paisa - $25.000\n- Ajiaco Santafereno - $22.000\n- Sancocho de Gallina - $20.000\n\nTodos incluyen bebida y postre del dia.', options: [
+        menu: { msg: 'Nuestros platos estrella:\n\n- Bandeja Paisa - $25.000\n- Ajiaco Santafereño - $22.000\n- Sancocho de Gallina - $20.000\n\nTodos incluyen bebida y postre del día.', options: [
             { label: 'Reservar mesa', next: 'reserva_start' }, { label: 'Pedir domicilio', next: 'domicilios' }, { label: 'Inicio', next: 'welcome' }
         ]},
-        horarios: { msg: 'Horarios de atencion:\n\nLunes a Domingo\n11:00 AM - 9:00 PM\n\nLos esperamos!', options: [
-            { label: 'Ver menu', next: 'menu' }, { label: 'Reservar mesa', next: 'reserva_start' }, { label: 'Ubicacion', next: 'ubicacion' }, { label: 'Inicio', next: 'welcome' }
+        horarios: { msg: 'Horarios de atención:\n\nLunes a Domingo\n11:00 AM - 9:00 PM\n\nLos esperamos!', options: [
+            { label: 'Ver menú', next: 'menu' }, { label: 'Reservar mesa', next: 'reserva_start' }, { label: 'Ubicación', next: 'ubicacion' }, { label: 'Inicio', next: 'welcome' }
         ]},
         ubicacion: { msg: 'Nos encuentras en:\n\nManizales, Caldas\n+57 324 562 0084', options: [
             { label: 'Google Maps', action: function(){window.open('https://maps.google.com?q=Manizales+Caldas','_blank');} },
@@ -47,7 +47,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         ]},
         domicilios: { msg: 'Hacemos domicilios!\n\nZona de cobertura: Manizales centro y alrededores.\nPedido minimo: $18.000\nDomicilio: $4.000\n\nHaz tu pedido por WhatsApp:', options: [
             { label: 'WhatsApp', action: function(){window.open('https://wa.me/573245620084?text=Hola!%20Quiero%20hacer%20un%20pedido','_blank');} },
-            { label: 'Ver menu', next: 'menu' }, { label: 'Inicio', next: 'welcome' }
+            { label: 'Ver menú', next: 'menu' }, { label: 'Inicio', next: 'welcome' }
         ]}
     };
     var reserva = { personas: null, fecha: null, hora: null, nombre: null, telefono: null };
@@ -120,7 +120,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 return botSay(r, 'system');
             }).then(function(){
                 opts.innerHTML = ''; opts.style.display = 'flex';
-                [{label:'Ver menu',next:'menu'},{label:'Como llegar',next:'ubicacion'},{label:'Inicio',next:'welcome'}].forEach(function(o){
+                [{label:'Ver menú',next:'menu'},{label:'Como llegar',next:'ubicacion'},{label:'Inicio',next:'welcome'}].forEach(function(o){
                     var b=document.createElement('button'); b.className='chat-opt'; b.textContent=o.label;
                     b.addEventListener('click',function(){addMsg(o.label,'user'); setTimeout(function(){showFaq(o.next);},400);}); opts.appendChild(b);
                 });

@@ -206,7 +206,7 @@ img {
 .hero {
   min-height: 100vh;
   background: linear-gradient(rgb(18,18,18,0.45), rgb(18,18,18,0.75)),
-              url('https://images.unsplash.com/photo-1560869713-da86a9ec15c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+              url('../img/hero.jpg') center/cover no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: center;
